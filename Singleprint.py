@@ -1,0 +1,1 @@
+print("Hello","\nGood morning","\nHave a good day")
