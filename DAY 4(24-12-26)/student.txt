@@ -1,0 +1,3 @@
+====STUDENT DETAILS=====Name    : riya
+Roll no : 456
+Marks   : 45
