@@ -1,0 +1,3 @@
+name: Priya
+course: B.sc AI&DS
+mark: 56

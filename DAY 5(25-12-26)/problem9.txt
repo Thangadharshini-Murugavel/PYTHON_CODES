@@ -1,0 +1,27 @@
+C:\Users\ELCOT>mkdir StudentManagement
+
+C:\Users\ELCOT>cd StudentManagement
+
+C:\Users\ELCOT\StudentManagement>python -m venv student_env
+
+C:\Users\ELCOT\StudentManagement>student_env\scripts\activate
+
+(student_env) C:\Users\ELCOT\StudentManagement>pip install numpy
+Collecting numpy
+  Downloading numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 2.2 MB/s  0:00:05
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(student_env) C:\Users\ELCOT\StudentManagement>pip list
+Package Version
+------- -------
+numpy   2.5.5
+pip     26.1.2
+
+(student_env) C:\Users\ELCOT\StudentManagement>deactivate
+C:\Users\ELCOT\StudentManagement>^A

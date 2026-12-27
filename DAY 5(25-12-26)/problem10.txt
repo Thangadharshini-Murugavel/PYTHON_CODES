@@ -1,0 +1,66 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ELCOT>mkdir DependancyProject
+
+C:\Users\ELCOT>cd DependancyProject
+
+C:\Users\ELCOT\DependancyProject>python -m venv project_env
+
+C:\Users\ELCOT\DependancyProject>project_env\Scripts\activate
+
+(project_env) C:\Users\ELCOT\DependancyProject>pip install numpy pandas
+Collecting numpy
+  Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Collecting pandas
+  Downloading pandas-3.1.2-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Collecting python-dateutil>=2.9.0 (from pandas)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+Downloading pandas-3.1.2-cp314-cp314-win_amd64.whl (10.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 2.3 MB/s  0:00:04
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, pandas
+Successfully installed numpy-2.5.5 pandas-3.1.2 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(project_env) C:\Users\ELCOT\DependancyProject>pip freeze>requirements,txt
+ERROR: unknown command "freeze,txt" - maybe you meant "freeze"
+
+(project_env) C:\Users\ELCOT\DependancyProject>pip freeze>requirements.txt
+
+(project_env) C:\Users\ELCOT\DependancyProject>deactivate
+C:\Users\ELCOT\DependancyProject>python -m venv test_env
+
+C:\Users\ELCOT\DependancyProject>pip install -r requirements.txt
+Collecting numpy==2.5.5 (from -r requirements.txt (line 1))
+  Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Collecting pandas==3.1.2 (from -r requirements.txt (line 2))
+  Using cached pandas-3.1.2-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Collecting python-dateutil==4.0.0 (from -r requirements.txt (line 3))
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata==2026.6 (from -r requirements.txt (line 4))
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+Using cached pandas-3.1.2-cp314-cp314-win_amd64.whl (10.8 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, pandas
+Successfully installed numpy-2.5.5 pandas-3.1.2 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+C:\Users\ELCOT\DependancyProject>pip list
+Package         Version
+--------------- -------
+numpy           2.5.5
+pandas          3.1.2
+pip             26.1.2
+python-dateutil 4.0.0
+tzdata          2026.6
