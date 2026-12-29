@@ -1,0 +1,16 @@
+[
+    {
+        "account_number": 100001,
+        "customer_id": "CUST0001",
+        "account_type": "Savings",
+        "balance": 10500,
+        "minimum_balance": 1000
+    },
+    {
+        "account_number": 100002,
+        "customer_id": "CUST0002",
+        "account_type": "Savings",
+        "balance": 66500,
+        "minimum_balance": 1000
+    }
+]
